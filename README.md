@@ -1,8 +1,21 @@
+![CipherVault — EARLY ENCRYPTION EXPERIMENT](docs/portfolio/cover.svg)
+
 # CipherVault | File Encryption Experiment
 
-**Python · Prototype**
+`Python` &nbsp; `Prototype`
 
 An early encryption-related code fragment exploring file delivery and executable packaging.
+
+[Explore the source](#explore-the-source) · [Project notes](#project-notes) · [License](#license) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Incomplete experiment | What to explore |
+| :--- | :--- |
+| **File delivery** | Packaging fragment |
+| **Not ready for sensitive data** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -16,4 +29,6 @@ The current tracked Python file is incomplete and does not expose a runnable app
 
 See [LICENSE](LICENSE).
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
